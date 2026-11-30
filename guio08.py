@@ -13,6 +13,7 @@ tabla.heading("programa", text="Programa")
 tabla.insert("", "end", values=("cesar", "ADSO"))          # Primera fila
 tabla.insert("", "end", values=("emmnauel", "Programación")) # Segunda fila
 
+
 tabla.pack(fill="both", expand=True, padx=12, pady=12)
 
 ventana.mainloop()
